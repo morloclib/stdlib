@@ -1,5 +1,5 @@
 name: stdlib
-version: 0.28.0
+version: 0.29.0
 homepage: https://github.com/morloclib/stdlib
 synopsis: Wraps all stdlib modules
 description: A meta-module re-exporting all stdlib modules
@@ -55,7 +55,7 @@ morloc-deps:
   - name: parallel
     git-hash: "e2dd5a304f4864eb769db1de76880be94ce4e48f"
   - name: parallel-cpp
-    git-hash: "3b3b7d7a1e4c00edf7494891e98cfc291744f199"
+    git-hash: "de1578ac0c96995f918cbcda4a0f699c5ea89e3b"
   - name: parallel-py
     git-hash: "10f48cd9a37a3f4913bb2e4e7a14021c680e82ce"
   - name: parallel-rust
@@ -73,7 +73,7 @@ morloc-deps:
   - name: root
     git-hash: "38eea7be6c0c8f6ce2aa53d654b452310eada3ab"
   - name: root-cpp
-    git-hash: "c8c63a9441c0de1fbb420b0794147749ea1e22cf"
+    git-hash: "40d285a4c73faaee33c2d419878643e45f8c82cc"
   - name: root-py
     git-hash: "505a57225eafbb1598f3d1a9b45b661143702a30"
   - name: root-r
