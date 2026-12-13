@@ -1,6 +1,6 @@
 name: stdlib
 library: std
-version: 0.30.0
+version: 0.31.0
 homepage: https://github.com/morloclib/stdlib
 synopsis: Wraps all stdlib modules
 description: A meta-module re-exporting all stdlib modules
@@ -74,11 +74,11 @@ morloc-deps:
   - name: root
     git-hash: "2406037796177bceb07fe4b5c1f20a7c61ab0b68"
   - name: root-cpp
-    git-hash: "6abad890820e228cb8de1adf3d09f2157982bec2"
+    git-hash: "91e3a991d7d05870bdd78b9d49e18749efb1d12a"
   - name: root-py
     git-hash: "73c8a211ad914fd59f45058638a401ae65c2024a"
   - name: root-r
-    git-hash: "b955bce04d60d5905291c25d8c995cb301535b18"
+    git-hash: "3be282f59f68815dca4c4ce30e3c25c8ce0bbc6d"
   - name: root-rust
     git-hash: "05ec78b453d8a4410e581fdd89c77b6c1afd0a2c"
   - name: set
