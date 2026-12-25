@@ -1,6 +1,6 @@
 name: stdlib
 library: std
-version: 0.32.0
+version: 0.32.1
 homepage: https://github.com/morloclib/stdlib
 synopsis: Wraps all stdlib modules
 description: A meta-module re-exporting all stdlib modules

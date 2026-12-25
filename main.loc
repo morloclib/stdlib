@@ -4,19 +4,23 @@ import bits
 import bits-cpp
 import bits-py
 import bits-r
+import bits-rust
 import internal
 import map (Map)
 import map-cpp (Map)
 import map-py (Map)
 import map-r (Map)
+import map-rust (Map)
 import math
 import math-cpp
 import math-py
 import math-r
+import math-rust
 import maybe
 import maybe-cpp
 import maybe-py
 import maybe-r
+import maybe-rust
 import parallel
 import parallel-cpp
 import parallel-py
@@ -25,6 +29,7 @@ import random
 import random-cpp
 import random-py
 import random-r
+import random-rust
 import root
 import root-cpp
 import root-py
@@ -34,9 +39,11 @@ import set (Set)
 import set-cpp (Set)
 import set-py (Set)
 import set-r (Set)
+import set-rust (Set)
 import shell
 import shell-cpp
 import shell-py
+import shell-rust
 import stream
 import stream-cpp
 import stream-py
@@ -46,8 +53,10 @@ import table
 import table-cpp
 import table-py
 import table-r
+import table-rust
 import time
 import time-py
+import time-rust
 import tensor
 import tensor-cpp
 import tensor-py
@@ -57,6 +66,7 @@ import text
 import text-cpp
 import text-py
 import text-r
+import text-rust
 import unittest
 import vector
 import vector-cpp
