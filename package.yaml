@@ -1,6 +1,6 @@
 name: stdlib
 library: std
-version: 0.31.0
+version: 0.32.0
 homepage: https://github.com/morloclib/stdlib
 synopsis: Wraps all stdlib modules
 description: A meta-module re-exporting all stdlib modules
@@ -52,7 +52,7 @@ morloc-deps:
   - name: maybe-r
     git-hash: "22c8a9e9f45fde94c899aa00ba90b8bfeebf78aa"
   - name: maybe-rust
-    git-hash: "9b475930d82a208efed1cdfaf7d6e0d9806e1dd0"
+    git-hash: "1321a08cda8a16ce11224a8db8acfa5a5964fc7d"
   - name: parallel
     git-hash: "6656140b54bf14bbac54bc8cf3f623a68789c64f"
   - name: parallel-cpp
@@ -60,7 +60,7 @@ morloc-deps:
   - name: parallel-py
     git-hash: "cf6b7dfd3de120139193db441d4b2fb7e33d73cd"
   - name: parallel-rust
-    git-hash: "7601c7b219b629059006671bdeb55eb03b47cda5"
+    git-hash: "5c058ab9fe3b51efb5bd4c176c75114472cdd941"
   - name: random
     git-hash: "1ae01c76fda33c9e2359e203f460298b40a43f5a"
   - name: random-cpp
@@ -72,15 +72,15 @@ morloc-deps:
   - name: random-rust
     git-hash: "dae012939e9d0daa025eb7a4f23abbf099cc3230"
   - name: root
-    git-hash: "2406037796177bceb07fe4b5c1f20a7c61ab0b68"
+    git-hash: "6614716d240c39963c76b86aa205a386ea16f0af"
   - name: root-cpp
-    git-hash: "91e3a991d7d05870bdd78b9d49e18749efb1d12a"
+    git-hash: "b0d4cd688a144536cebcb961c984a3befa6b1f96"
   - name: root-py
-    git-hash: "73c8a211ad914fd59f45058638a401ae65c2024a"
+    git-hash: "e4330f4516d7da6fe1b9aed50ba0eb812d6b220e"
   - name: root-r
-    git-hash: "3be282f59f68815dca4c4ce30e3c25c8ce0bbc6d"
+    git-hash: "a2229ea0e37514f79bb3ebc0e0ebcf0385132c00"
   - name: root-rust
-    git-hash: "05ec78b453d8a4410e581fdd89c77b6c1afd0a2c"
+    git-hash: "431ae78f038823d25ac03dff73c54421fa03b765"
   - name: set
     git-hash: "e8284f9728220932f85670ab9c25dfe2f147760c"
   - name: set-cpp
@@ -92,7 +92,7 @@ morloc-deps:
   - name: set-rust
     git-hash: "5f3c9284cc097a573e2736a3bfafa46cee4e4812"
   - name: shell
-    git-hash: "fcb41ec6c5935a2834832300ebd139d46990244b"
+    git-hash: "b9ef029224c737be8f16239ecd5cd6ee90bafc9d"
   - name: shell-cpp
     git-hash: "8df5bccac9085d7d5e90458cd8198cc1843e8f9d"
   - name: shell-py
@@ -108,7 +108,7 @@ morloc-deps:
   - name: stream-r
     git-hash: "5c81795d416d1d4238efb3ac2b00d920b92c6fbf"
   - name: stream-rust
-    git-hash: "6c23199371949825d0ca438a4425fe5231b81be0"
+    git-hash: "545ea04f00b272357162cfb35648fc2a5ec4b5ae"
   - name: table
     git-hash: "27ed5307ef9476b3234a6d9e2892afa5da764032"
   - name: table-cpp
